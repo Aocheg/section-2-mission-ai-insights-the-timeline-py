@@ -1,5 +1,7 @@
 # The AI Timeline Pyramid — Mission 2 (Complete Interactive Artifact)
 
+**Live Interactive Timeline:** https://aocheg.github.io/section-2-mission-ai-insights-the-timeline-py/
+
 An interactive web timeline tracing the evolution of Artificial Intelligence from foundational mathematical models (1943) to modern generative AI, large language models, and open questions about Artificial General Intelligence (AGI).
 
 Open [`index.html`](index.html) in any browser (no build step or backend required) to explore all **32 milestones** across **8 narrowing pyramid layers**.
